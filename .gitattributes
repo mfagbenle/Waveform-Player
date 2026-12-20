@@ -1,0 +1,35 @@
+* text=auto eol=lf
+
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+*.sh  text eol=lf
+*.tcl text eol=lf
+*.py  text eol=lf
+
+*.v    text eol=lf
+*.sv   text eol=lf
+*.vhd  text eol=lf
+*.xdc  text eol=lf
+*.mem  text eol=lf
+*.bd   text eol=lf
+*.f    text eol=lf
+*.m    text eol=lf
+
+*.dcp binary
+*.bit binary
+*.pdi binary
+*.ltx binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.xsa binary
+*.elf binary
+*.bin binary
+*.mcs binary
+*.zip binary
+*.mat binary
+*.wdb binary
+*.fig binary
+*.coe text eol=lf
+*.h5  binary

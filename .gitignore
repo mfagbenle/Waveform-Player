@@ -1,0 +1,36 @@
+/work/
+/data/captured/
+/data/generated/AWG_signals/
+*.xpr
+*.jou
+*.log
+*.str
+.Xil/
+*.cache/
+*.runs/
+*.gen/
+*.sim/
+*.ip_user_files/
+*.dcp
+*.bit
+*.pdi
+*.ltx
+*.rpt
+sw/**/build/
+.DS_Store
+
+# simulation
+xsim.dir/
+xsim_work/
+*.wdb
+*.vcd
+*.pb
+*.wcfg
+webtalk*
+work/
+transcript
+*.wlf
+
+# MATLAB
+*.asv
+*.m~
